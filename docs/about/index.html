@@ -1,65 +1,170 @@
 <!DOCTYPE html>
-
-
 <html lang="en">
-
-
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="Content-Type" content="text/html">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Valentina Chavez</title>
+  <link rel="icon" href="../images/icons/tulip.msft.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --cream: #F5F0EB; --warm-white: #FDFBF8; --terracotta: #C4704B;
+      --brown: #3D2B1F; --brown-mid: #6B5344; --brown-light: #9E8B7D;
+    }
+    body { font-family: 'Lato', sans-serif; font-weight: 300; color: var(--brown); background: var(--cream); }
+    a { color: var(--brown); text-decoration: none; }
 
-	<title>Valentina Chavez Art Portfolio: About</title>
+    .site-nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.5rem 3rem; background: var(--warm-white);
+      border-bottom: 1px solid rgba(61,43,31,0.06);
+    }
+    .site-nav .logo { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.3rem; letter-spacing: 0.03em; }
+    .site-nav .links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
+    .site-nav .links a {
+      font-size: 0.82rem; font-weight: 400; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--brown-mid); transition: color 0.25s;
+    }
+    .site-nav .links a:hover { color: var(--terracotta); }
+    .site-nav .links a.active { color: var(--terracotta); border-bottom: 1px solid var(--terracotta); }
 
-    	<!-- <link href="./images/favicon.ico" rel="icon"> -->
-    	<!-- <link href="./portfolio.css" rel="stylesheet"> -->
-	<!-- comment -->
+    .page-header { text-align: center; padding: 4rem 2rem 3rem; background: var(--warm-white); }
+    .page-header h1 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300;
+      font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: 0.04em;
+    }
 
-	<style>
+    .about-content {
+      max-width: 680px; margin: 0 auto; padding: 3rem 2rem 4rem;
+    }
+    .about-content p {
+      font-size: 1.05rem; line-height: 1.85; margin-bottom: 2rem;
+    }
+    .about-content em { font-style: italic; }
 
-	</style>
+    .cv-section { max-width: 680px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .cv-section h2 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 400;
+      font-size: 1.8rem; margin-bottom: 2rem; letter-spacing: 0.03em;
+    }
+    .cv-item { padding: 1rem 0; border-bottom: 1px solid rgba(61,43,31,0.08); }
+    .cv-item .title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.05rem; }
+    .cv-item .venue { font-size: 0.88rem; color: var(--brown-mid); margin-top: 0.15rem; }
+    .cv-item .desc { font-size: 0.82rem; font-style: italic; color: var(--brown-light); margin-top: 0.25rem; }
+
+    .contact-section { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 5rem; }
+    .contact-section h2 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 400;
+      font-size: 1.8rem; margin-bottom: 1.5rem; letter-spacing: 0.03em;
+    }
+    .contact-section p { margin-bottom: 0.8rem; font-size: 1rem; }
+    .contact-section a {
+      color: var(--terracotta); border-bottom: 1px solid transparent; transition: border-color 0.25s;
+    }
+    .contact-section a:hover { border-color: var(--terracotta); }
+
+    footer {
+      text-align: center; padding: 3rem 2rem; background: var(--warm-white);
+      border-top: 1px solid rgba(61,43,31,0.06);
+      font-size: 0.8rem; color: var(--brown-light); letter-spacing: 0.08em;
+    }
+
+    @media (max-width: 540px) {
+      .site-nav { flex-direction: column; gap: 0.8rem; padding: 1rem 1.5rem; }
+      .site-nav .links { gap: 1rem; justify-content: center; }
+      .about-content, .cv-section, .contact-section { padding-left: 1.2rem; padding-right: 1.2rem; }
+    }
+  </style>
 </head>
-
-
 <body>
 
-<header>
-	<div class="header">
-		<h1>Valentina Chavez Art Portfolio: About</h1>
-		<a href="../index.html">back to homepage</a>
-		<hr/>
-	</div>
-</header>
+<nav class="site-nav">
+  <a href="../index.html" class="logo">Valentina Chavez</a>
+  <div class="links">
+    <a href="../paintings/index.html">Paintings</a>
+    <a href="../works-on-paper-and-prints/index.html">Works on Paper</a>
+    <a href="../paper-pulp/index.html">Paper Pulp</a>
+    <a href="../about/index.html" class="active">About</a>
+  </div>
+</nav>
 
-<main>
-	<div class="row">
-		<div class="col">
-			<h2>Section Text</h2>
-		</div>
-	</div>
-    <div class="row">
-		<div class="col">
-			<h4>Other Sections</h4>
-            		<!-- - <a href="../about/index.html">About</a> -->
-            		<!-- <br><br> -->
-            		- <a href="../paintings/index.html">Paintings</a>
-            		<br><br>
-            		- <a href="../works-on-paper-and-prints/index.html">Works on Paper & Prints</a>
-            		<br><br>
-            		- <a href="../paper-pulp/index.html">Paper Pulp</a>
-            		<br><br>
-            		- <a href="../nikon-coolpix-4600/index.html">Nikon Coolpix 4600</a>
-            		<br><br>
-		</div>
-	</div>
-</main>
-	
-<footer>
-    <hr/>
-    Valentina Chavez
-</footer>
+<div class="page-header">
+  <h1>About</h1>
+</div>
+
+<div class="about-content">
+  <p>Valentina Chavez (b. 2002, Redlands, CA). In 2023, she received degrees in Art History with emphasis on Museum Studies and Art with emphasis on Painting at the University of California, Santa Barbara. Chavez received her degree in Art from the College of Creative Studies at UCSB and participated in the departmental Art Honors Program. She works as a studio assistant in Summerland, CA. Chavez has already been included in several exhibitions including <em>10 People</em>, <em>Breast Fest</em>, and <em>Secret Shape</em> at the Glass Box Gallery in Santa Barbara, CA. Her work was most recently shown at the CCS Gallery in a solo exhibition titled <em>Biophilia</em> and her work was exhibited in <em>tributaries</em> at the Art, Design, &amp; Architecture Museum at UCSB.</p>
+</div>
+
+<div class="cv-section">
+  <h2>Exhibitions &amp; Publications</h2>
+  <div class="cv-item">
+    <div class="title">The Paint Rag &mdash; Issue 3</div>
+    <div class="venue">Fall 2025</div>
+    <div class="desc">Essay titled: Diary of Disillusionment</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Ready to Hang</div>
+    <div class="venue">Santa Barbara Community Arts Workshop &middot; November 17, 2023</div>
+    <div class="desc">Group Exhibition</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Buffet</div>
+    <div class="venue">The Pink House &middot; September 15 &ndash; 28, 2023</div>
+    <div class="desc">Group Exhibition</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">tributaries</div>
+    <div class="venue">Art, Design, &amp; Architecture Museum, UCSB &middot; June 6 &ndash; 18, 2023</div>
+    <div class="desc">Undergraduate Exhibition</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Biophilia</div>
+    <div class="venue">CCS Gallery &middot; May 5 &ndash; 12, 2023</div>
+    <div class="desc">Solo exhibition</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Secret Shape</div>
+    <div class="venue">Glass Box Gallery &middot; April 17 &ndash; 28, 2023</div>
+    <div class="desc">Culminating group exhibition for the Art Honors Program</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Breast Fest</div>
+    <div class="venue">Glass Box Gallery &middot; February 21 &ndash; March 3, 2023</div>
+    <div class="desc">Curated a 3-person group show &amp; presented paintings and drawings</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">10 People</div>
+    <div class="venue">Glass Box Gallery &middot; November 7 &ndash; 11, 2022</div>
+    <div class="desc">Presented work with the 2023 Art Honors Cohort</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Gallery 68</div>
+    <div class="venue">Isla Vista &middot; April 9, 2022</div>
+    <div class="desc">Group show curated by Malia Cashel and Asha Mcgee</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Open Ended Gallery</div>
+    <div class="venue">Isla Vista &middot; March 4, 2022</div>
+    <div class="desc">Group show curated by Tristan Patterson</div>
+  </div>
+  <div class="cv-item">
+    <div class="title">Conversations with Collections</div>
+    <div class="venue">Glass Box Gallery &middot; February 21 &ndash; 25, 2022</div>
+    <div class="desc">Curatorial project with the Cheadle Center for Biological and Ecological Restoration</div>
+  </div>
+</div>
+
+<div class="contact-section">
+  <h2>Contact</h2>
+  <p><a href="mailto:valentinachavezart@gmail.com">valentinachavezart@gmail.com</a></p>
+  <p><a href="https://www.instagram.com/nynaclonk/" target="_blank" rel="noopener">Instagram: @nynaclonk</a></p>
+</div>
+
+<footer>&copy; 2025 Valentina Chavez</footer>
 
 </body>
-
-
 </html>
