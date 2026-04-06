@@ -1,65 +1,154 @@
 <!DOCTYPE html>
-
-
 <html lang="en">
-
-
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="Content-Type" content="text/html">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Valentina Chavez</title>
+  <link rel="icon" href="../images/icons/tulip.msft.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #FAFAF8; --text: #2C2C2C; --text-light: #7A7268; --accent: #8B7355; --rule: rgba(44,44,44,0.1); }
+    body { font-family: 'EB Garamond', serif; color: var(--text); background: var(--bg); line-height: 1.7; }
+    a { color: var(--text); text-decoration: none; transition: color 0.25s; }
+    a:hover { color: var(--accent); }
 
-	<title>Valentina Chavez Art Portfolio: About</title>
+    nav { display: flex; justify-content: center; gap: 2.5rem; padding: 1.5rem 2rem; border-bottom: 1px solid var(--rule); }
+    nav a { font-family: 'Cormorant Garamond', serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-light); }
+    nav a.active { color: var(--text); }
 
-    	<!-- <link href="./images/favicon.ico" rel="icon"> -->
-    	<!-- <link href="./portfolio.css" rel="stylesheet"> -->
-	<!-- comment -->
+    .page-title { text-align: center; padding: 5rem 2rem 3rem; }
+    .page-title h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: 0.06em; }
 
-	<style>
+    .content { max-width: 580px; margin: 0 auto; padding: 0 2rem; }
 
-	</style>
+    .bio { margin-bottom: 4rem; }
+    .bio p { font-size: 1.08rem; line-height: 1.9; }
+
+    .cv { margin-bottom: 4rem; }
+    .cv h2 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300;
+      font-size: 1.6rem; letter-spacing: 0.08em;
+      margin-bottom: 2.5rem; text-align: center;
+    }
+
+    .cv-entry { margin-bottom: 1.8rem; }
+    .cv-entry .name { font-weight: 500; font-size: 1.02rem; }
+    .cv-entry .details { font-size: 0.92rem; color: var(--text-light); margin-top: 0.15rem; }
+    .cv-entry .type { font-size: 0.85rem; font-style: italic; color: var(--text-light); margin-top: 0.1rem; }
+
+    .contact { margin-bottom: 5rem; text-align: center; }
+    .contact h2 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300;
+      font-size: 1.6rem; letter-spacing: 0.08em; margin-bottom: 1.5rem;
+    }
+    .contact p { margin-bottom: 0.6rem; font-size: 1rem; }
+    .contact a { color: var(--accent); }
+    .contact a:hover { color: var(--text); }
+
+    footer {
+      text-align: center; padding: 4rem 2rem;
+      font-family: 'Cormorant Garamond', serif; font-size: 0.75rem;
+      letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-light);
+    }
+
+    @media (max-width: 600px) {
+      nav { gap: 1.5rem; padding: 1rem; } nav a { font-size: 0.7rem; }
+      .content { padding: 0 1.2rem; }
+    }
+  </style>
 </head>
-
-
 <body>
 
-<header>
-	<div class="header">
-		<h1>Valentina Chavez Art Portfolio: About</h1>
-		<a href="../index.html">back to homepage</a>
-		<hr/>
-	</div>
-</header>
+<nav>
+  <a href="../paintings/index.html">Paintings</a>
+  <a href="../works-on-paper-and-prints/index.html">Works on Paper</a>
+  <a href="../paper-pulp/index.html">Paper Pulp</a>
+  <a href="../about/index.html" class="active">About</a>
+  <a href="../index.html">Home</a>
+</nav>
 
-<main>
-	<div class="row">
-		<div class="col">
-			<h2>Section Text</h2>
-		</div>
-	</div>
-    <div class="row">
-		<div class="col">
-			<h4>Other Sections</h4>
-            		<!-- - <a href="../about/index.html">About</a> -->
-            		<!-- <br><br> -->
-            		- <a href="../paintings/index.html">Paintings</a>
-            		<br><br>
-            		- <a href="../works-on-paper-and-prints/index.html">Works on Paper & Prints</a>
-            		<br><br>
-            		- <a href="../paper-pulp/index.html">Paper Pulp</a>
-            		<br><br>
-            		- <a href="../nikon-coolpix-4600/index.html">Nikon Coolpix 4600</a>
-            		<br><br>
-		</div>
-	</div>
-</main>
-	
-<footer>
-    <hr/>
-    Valentina Chavez
-</footer>
+<div class="page-title">
+  <h1>About</h1>
+</div>
+
+<div class="content">
+
+  <div class="bio">
+    <p>Valentina Chavez (b. 2002, Redlands, CA). In 2023, she received degrees in Art History with emphasis on Museum Studies and Art with emphasis on Painting at the University of California, Santa Barbara. Chavez received her degree in Art from the College of Creative Studies at UCSB and participated in the departmental Art Honors Program. She works as a studio assistant in Summerland, CA. Chavez has already been included in several exhibitions including <em>10 People</em>, <em>Breast Fest</em>, and <em>Secret Shape</em> at the Glass Box Gallery in Santa Barbara, CA. Her work was most recently shown at the CCS Gallery in a solo exhibition titled <em>Biophilia</em> and her work was exhibited in <em>tributaries</em> at the Art, Design, &amp; Architecture Museum at UCSB.</p>
+  </div>
+
+  <div class="cv">
+    <h2>Exhibitions &amp; Publications</h2>
+
+    <div class="cv-entry">
+      <div class="name">The Paint Rag &mdash; Issue 3</div>
+      <div class="details">Fall 2025</div>
+      <div class="type">Essay: Diary of Disillusionment</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Ready to Hang</div>
+      <div class="details">Santa Barbara Community Arts Workshop, November 17, 2023</div>
+      <div class="type">Group Exhibition</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Buffet</div>
+      <div class="details">The Pink House, September 15 &ndash; 28, 2023</div>
+      <div class="type">Group Exhibition</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">tributaries</div>
+      <div class="details">Art, Design, &amp; Architecture Museum, UCSB, June 6 &ndash; 18, 2023</div>
+      <div class="type">Undergraduate Exhibition</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Biophilia</div>
+      <div class="details">CCS Gallery, May 5 &ndash; 12, 2023</div>
+      <div class="type">Solo exhibition</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Secret Shape</div>
+      <div class="details">Glass Box Gallery, April 17 &ndash; 28, 2023</div>
+      <div class="type">Culminating group exhibition for the Art Honors Program</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Breast Fest</div>
+      <div class="details">Glass Box Gallery, February 21 &ndash; March 3, 2023</div>
+      <div class="type">Curated a 3-person group show</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">10 People</div>
+      <div class="details">Glass Box Gallery, November 7 &ndash; 11, 2022</div>
+      <div class="type">2023 Art Honors Cohort</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Gallery 68</div>
+      <div class="details">Isla Vista, April 9, 2022</div>
+      <div class="type">Group show</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Open Ended Gallery</div>
+      <div class="details">Isla Vista, March 4, 2022</div>
+      <div class="type">Group show</div>
+    </div>
+    <div class="cv-entry">
+      <div class="name">Conversations with Collections</div>
+      <div class="details">Glass Box Gallery, February 21 &ndash; 25, 2022</div>
+      <div class="type">Curatorial project with Cheadle Center</div>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:valentinachavezart@gmail.com">valentinachavezart@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/nynaclonk/" target="_blank" rel="noopener">Instagram: @nynaclonk</a></p>
+  </div>
+
+</div>
+
+<footer>Valentina Chavez &middot; 2025</footer>
 
 </body>
-
-
 </html>

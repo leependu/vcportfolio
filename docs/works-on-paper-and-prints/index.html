@@ -1,65 +1,78 @@
 <!DOCTYPE html>
-
-
 <html lang="en">
-
-
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="Content-Type" content="text/html">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<title>Valentina Chavez Art Portfolio: Works on Paper & Prints</title>
-
-    	<!-- <link href="./images/favicon.ico" rel="icon"> -->
-    	<!-- <link href="./portfolio.css" rel="stylesheet"> -->
-	<!-- comment -->
-
-	<style>
-
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Works on Paper &amp; Prints — Valentina Chavez</title>
+  <link rel="icon" href="../images/icons/tulip.msft.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #FAFAF8; --text: #2C2C2C; --text-light: #7A7268; --accent: #8B7355; --rule: rgba(44,44,44,0.1); }
+    body { font-family: 'EB Garamond', serif; color: var(--text); background: var(--bg); }
+    a { color: var(--text); text-decoration: none; transition: color 0.25s; }
+    a:hover { color: var(--accent); }
+    nav { display: flex; justify-content: center; gap: 2.5rem; padding: 1.5rem 2rem; border-bottom: 1px solid var(--rule); }
+    nav a { font-family: 'Cormorant Garamond', serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-light); }
+    nav a.active { color: var(--text); }
+    .page-title { text-align: center; padding: 5rem 2rem 4rem; }
+    .page-title h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: 0.06em; }
+    .works { max-width: 800px; margin: 0 auto; padding: 0 2rem 6rem; }
+    .work { margin-bottom: 100px; text-align: center; }
+    .work img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .work .caption { margin-top: 1.2rem; font-size: 0.95rem; font-style: italic; color: var(--text-light); }
+    footer { text-align: center; padding: 4rem 2rem; font-family: 'Cormorant Garamond', serif; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-light); }
+    @media (max-width: 600px) { nav { gap: 1.5rem; padding: 1rem; } nav a { font-size: 0.7rem; } .works { padding: 0 1.2rem 4rem; } .work { margin-bottom: 70px; } }
+  </style>
 </head>
-
-
 <body>
 
-<header>
-	<div class="header">
-		<h1>Valentina Chavez Art Portfolio: Works on Paper & Prints</h1>
-		<a href="../index.html">back to homepage</a>
-		<hr/>
-	</div>
-</header>
+<nav>
+  <a href="../paintings/index.html">Paintings</a>
+  <a href="../works-on-paper-and-prints/index.html" class="active">Works on Paper</a>
+  <a href="../paper-pulp/index.html">Paper Pulp</a>
+  <a href="../about/index.html">About</a>
+  <a href="../index.html">Home</a>
+</nav>
 
-<main>
-	<div class="row">
-		<div class="col">
-			<h2>Section Text</h2>
-		</div>
-	</div>
-    <div class="row">
-		<div class="col">
-			<h4>Other Sections</h4>
-            		- <a href="../about/index.html">About</a>
-            		<br><br>
-            		- <a href="../paintings/index.html">Paintings</a>
-            		<br><br>
-            		<!-- - <a href="../works-on-paper-and-prints/index.html">Works on Paper & Prints</a> -->
-            		<!-- <br><br> -->
-            		- <a href="../paper-pulp/index.html">Paper Pulp</a>
-            		<br><br>
-            		- <a href="../nikon-coolpix-4600/index.html">Nikon Coolpix 4600</a>
-            		<br><br>
-		</div>
-	</div>
-</main>
-	
-<footer>
-    <hr/>
-    Valentina Chavez
-</footer>
+<div class="page-title">
+  <h1>Works on Paper &amp; Prints</h1>
+</div>
+
+<div class="works">
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/aaron-in-hat.png" alt="Aaron in Hat" loading="lazy">
+    <div class="caption">Aaron in Hat</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/brown-drawing-1.png" alt="Brown Drawing 1" loading="lazy">
+    <div class="caption">Brown Drawing 1</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/brown-drawings-2.png" alt="Brown Drawings 2" loading="lazy">
+    <div class="caption">Brown Drawings 2</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/brown-drawings-3.JPG" alt="Brown Drawings 3" loading="lazy">
+    <div class="caption">Brown Drawings 3</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/legs-i.png" alt="Legs I" loading="lazy">
+    <div class="caption">Legs I</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/legs-ii.png" alt="Legs II" loading="lazy">
+    <div class="caption">Legs II</div>
+  </div>
+  <div class="work">
+    <img src="../images/works-on-paper-and-prints/legs-iii.png" alt="Legs III" loading="lazy">
+    <div class="caption">Legs III</div>
+  </div>
+</div>
+
+<footer>Valentina Chavez &middot; 2025</footer>
 
 </body>
-
-
 </html>

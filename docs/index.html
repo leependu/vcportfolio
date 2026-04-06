@@ -1,64 +1,157 @@
 <!DOCTYPE html>
-
-
 <html lang="en">
-
-
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="Content-Type" content="text/html">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valentina Chavez</title>
+  <link rel="icon" href="./images/icons/tulip.msft.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
-	<title>Valentina Chavez Art Portfolio: Homepage</title>
+    :root {
+      --bg: #FAFAF8;
+      --text: #2C2C2C;
+      --text-light: #7A7268;
+      --accent: #8B7355;
+      --rule: rgba(44, 44, 44, 0.1);
+    }
 
-    	<!-- <link href="./images/favicon.ico" rel="icon"> -->
-    	<!-- <link href="./portfolio.css" rel="stylesheet"> -->
-	<!-- comment -->
+    html { scroll-behavior: smooth; }
 
-	<style>
+    body {
+      font-family: 'EB Garamond', serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
 
-	</style>
+    a { color: var(--text); text-decoration: none; transition: color 0.25s; }
+    a:hover { color: var(--accent); }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      padding: 1.5rem 2rem;
+      background: rgba(250, 250, 248, 0.95);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    nav a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      letter-spacing: 0.06em;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .hero-nav {
+      margin-top: 4rem;
+      display: flex;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hero-nav a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    /* Featured image */
+    .hero-image {
+      margin-top: 5rem;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-image .caption {
+      text-align: center;
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--text-light);
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 4rem 2rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    @media (max-width: 600px) {
+      nav { gap: 1.5rem; padding: 1rem; }
+      nav a { font-size: 0.7rem; letter-spacing: 0.12em; }
+      .hero-nav { gap: 1.5rem; }
+    }
+  </style>
 </head>
-
-
 <body>
 
-<header>
-	<div class="header">
-		<h1>Valentina Chavez Art Portfolio: Homepage</h1>
-		<hr/>
-	</div>
-</header>
+<section class="hero">
+  <h1>Valentina<br>Chavez</h1>
 
-<main>
-	<div class="row">
-		<div class="col">
-			<h2>Hello!</h2>
-		</div>
-	</div>
-    <div class="row">
-		<div class="col">
-			<h4>Sections</h4>
-            		- <a href="./about/index.html">About</a>
-            		<br><br>
-			- <a href="./paintings/index.html">Paintings</a>
-            		<br><br>
-            		- <a href="./works-on-paper-and-prints/index.html">Works on Paper & Prints</a>
-            		<br><br>
-            		- <a href="./paper-pulp/index.html">Paper Pulp</a>
-            		<br><br>
-            		- <a href="./nikon-coolpix-4600/index.html">Nikon Coolpix 4600</a>
-            		<br><br>
-		</div>
-	</div>
-</main>
-	
-<footer>
-    <hr/>
-    Valentina Chavez
-</footer>
+  <div class="hero-nav">
+    <a href="./paintings/index.html">Paintings</a>
+    <a href="./works-on-paper-and-prints/index.html">Works on Paper</a>
+    <a href="./paper-pulp/index.html">Paper Pulp</a>
+    <a href="./about/index.html">About</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="./images/paintings/tempos-of-light.png" alt="Tempos of Light">
+    <div class="caption">Tempos of Light</div>
+  </div>
+</section>
+
+<footer>Valentina Chavez &middot; 2025</footer>
 
 </body>
-
-
 </html>
